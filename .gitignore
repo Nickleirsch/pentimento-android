@@ -1,0 +1,33 @@
+# Gradle and build output
+.gradle/
+/build/
+/app/build/
+/captures/
+.cxx/
+.externalNativeBuild/
+*.apk
+*.aab
+*.ap_
+
+# Local machine config (SDK location, personal settings)
+local.properties
+.claude/settings.local.json
+
+# Android Studio / IntelliJ / Kotlin tooling
+.idea/
+*.iml
+.kotlin/
+
+# Signing keys, secrets and environment files
+*.jks
+*.keystore
+keystore.properties
+secrets.properties
+.env
+.env.*
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

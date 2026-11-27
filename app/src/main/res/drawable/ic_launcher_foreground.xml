@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- The pen is drawn upright, then rotated into a writing angle. Every part
+         stays within 33 of the pivot, so rotation keeps it inside the safe zone. -->
+
+    <!-- Soft shadow on the paper -->
+    <group
+        android:rotation="45" android:pivotX="54" android:pivotY="54"
+        android:translateX="1.4" android:translateY="2.2">
+        <path android:fillColor="#14000000" android:pathData="M48.5,29.5 C48.5,25.6 51,23 54,23 C57,23 59.5,25.6 59.5,29.5 L59.2,54 L48.8,54 Z" />
+        <path android:fillColor="#14000000" android:pathData="M48.6,57.5 C49.1,61 49.9,64.5 49.9,68 L58.1,68 C58.1,64.5 58.9,61 59.4,57.5 Z" />
+        <path android:fillColor="#14000000" android:pathData="M49.9,68 L58.1,68 C58.3,71.5 57.6,77 54,85 C50.4,77 49.7,71.5 49.9,68 Z" />
+    </group>
+
+    <group android:rotation="45" android:pivotX="54" android:pivotY="54">
+
+        <!-- Barrel -->
+        <path android:pathData="M48.5,29.5 C48.5,25.6 51,23 54,23 C57,23 59.5,25.6 59.5,29.5 L59.2,54 L48.8,54 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="48.5" android:startY="24"
+                    android:endX="59.5" android:endY="54"
+                    android:type="linear">
+                    <item android:color="#FFB06A48" android:offset="0.0" />
+                    <item android:color="#FF9C5A3C" android:offset="0.55" />
+                    <item android:color="#FF7E4530" android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Highlight down the barrel -->
+        <path android:fillColor="#33FBF7F0" android:pathData="M50.5,29.5 C50.5,26.8 51.4,25.1 52.7,24.3 C51.8,25.8 51.7,27.4 51.7,29.5 L51.7,54 L50.5,54 Z" />
+
+        <!-- Pocket clip. Dark, not cream: where it overhangs the barrel it sits
+             against cream paper, and a cream clip disappears there. -->
+        <path android:fillColor="#FF2A2622" android:pathData="M59.6,25.5 C60.3,25.5 60.9,26.1 60.9,26.8 L60.9,40.7 C60.9,41.6 60.3,42.2 59.6,42.2 C58.9,42.2 58.3,41.6 58.3,40.7 L58.3,26.8 C58.3,26.1 58.9,25.5 59.6,25.5 Z" />
+
+        <!-- Trim ring between barrel and grip -->
+        <path android:fillColor="#FFF0E4D0" android:pathData="M48.4,54 L59.6,54 L59.4,57.5 L48.6,57.5 Z" />
+
+        <!-- Grip section -->
+        <path android:fillColor="#FF20201D" android:pathData="M48.6,57.5 C49.1,61 49.9,64.5 49.9,68 L58.1,68 C58.1,64.5 58.9,61 59.4,57.5 Z" />
+
+        <!-- Steel nib, breather hole and slit cut through to the paper -->
+        <path android:fillType="evenOdd" android:pathData="M49.9,68 L58.1,68 C58.3,71.5 57.6,77 54,85 C50.4,77 49.7,71.5 49.9,68 Z
+                              M52.1,73 A1.9,1.9 0 1,0 55.9,73 A1.9,1.9 0 1,0 52.1,73 Z
+                              M53.3,74.6 L54.7,74.6 L54.35,81.5 L54,84 L53.65,81.5 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="49" android:startY="68"
+                    android:endX="59" android:endY="85"
+                    android:type="linear">
+                    <item android:color="#FF7E7970" android:offset="0.0" />
+                    <item android:color="#FF56524B" android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+</vector>
